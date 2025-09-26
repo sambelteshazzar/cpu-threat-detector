@@ -1,0 +1,10 @@
+{
+    "cpu_warning_threshold": 80.0,
+    "cpu_critical_threshold": 95.0,
+    "temp_warning_threshold": 70.0,
+    "temp_critical_threshold": 85.0,
+    "max_processes": 400,
+    "monitor_interval": 5,
+    "enable_temperature_monitoring": true,
+    "enable_vulnerability_checks": true
+}
